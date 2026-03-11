@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-surface: #ffffff;
+  --color-surface-alt: #f8fafc;
+  --color-text: #1e293b;
+  --color-text-muted: #64748b;
+  --color-border: #e2e8f0;
+  --color-accent: #0f172a;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply antialiased;
+    color: var(--color-text);
+    background-color: var(--color-surface);
+  }
+}
+
+@layer utilities {
+  .scroll-snap-x-mandatory {
+    scroll-snap-type: x mandatory;
+  }
+  .scroll-snap-center {
+    scroll-snap-align: center;
+  }
+  .scroll-snap-start {
+    scroll-snap-align: start;
+  }
+}
+
+@keyframes float-1 {
+  0%, 100% { transform: translate(0, 0); }
+  25% { transform: translate(12px, -18px); }
+  50% { transform: translate(-8px, 10px); }
+  75% { transform: translate(15px, 8px); }
+}
+@keyframes float-2 {
+  0%, 100% { transform: translate(0, 0); }
+  25% { transform: translate(-10px, 12px); }
+  50% { transform: translate(14px, -8px); }
+  75% { transform: translate(-6px, -14px); }
+}
+@keyframes float-3 {
+  0%, 100% { transform: translate(0, 0); }
+  33% { transform: translate(-12px, -10px); }
+  66% { transform: translate(10px, 14px); }
+}
+@keyframes float-4 {
+  0%, 100% { transform: translate(0, 0); }
+  33% { transform: translate(8px, 12px); }
+  66% { transform: translate(-14px, -6px); }
+}
+.animate-float-1 { animation: float-1 8s ease-in-out infinite; }
+.animate-float-2 { animation: float-2 7s ease-in-out infinite; }
+.animate-float-3 { animation: float-3 9s ease-in-out infinite; }
+.animate-float-4 { animation: float-4 7.5s ease-in-out infinite; }
