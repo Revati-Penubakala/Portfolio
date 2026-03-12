@@ -73,7 +73,6 @@ export const person: Person = {
 };
 
 export const links: Links = {
-  github: "https://github.com/Revati-Penubakala",
 };
 
 export const experienceCard: ExperienceCard = {
